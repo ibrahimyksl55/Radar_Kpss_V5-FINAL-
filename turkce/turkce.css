@@ -1,0 +1,9 @@
+/* Akordeon ikonu için yumuşak dönüş efekti */
+.accordion-icon {
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Javascript bu sınıfı eklediğinde ikon 180 derece dönecek */
+.accordion-icon.rotate {
+    transform: rotate(180deg);
+}

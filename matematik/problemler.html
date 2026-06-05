@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problemler | Matematik Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../turkce/turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-house w-6"></i> Dashboard</a>
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="../turkce/turkce.html" class="sidebar-link"><i class="fa-solid fa-book w-6 text-slate-400"></i> Türkçe</a>
+            <a href="matematik.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;"><i class="fa-solid fa-calculator w-6" style="color: #4f46e5;"></i> Matematik</a>
+            <a href="../tarih/tarih.html" class="sidebar-link"><i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih</a>
+            <a href="../cografya/cografya.html" class="sidebar-link"><i class="fa-solid fa-earth-europe w-6 text-slate-400"></i> Coğrafya</a>
+            <a href="../vatandaslik/vatandaslik.html" class="sidebar-link"><i class="fa-solid fa-scale-balanced w-6 text-slate-400"></i> Vatandaşlık</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="matematik.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Matematik Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Problemler</h2>
+                    <p class="text-sm text-slate-500">Tüm problem türleri, stratejiler ve kritik formüller</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">Problemler Konusuna Giriş ve Çözüm Stratejisi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Problemler, KPSS Matematik testinin en önemli bölümüdür. Sınavdaki matematik sorularının büyük kısmı problem mantığı üzerine kuruludur. Amaç, verilen sözel bilgileri matematik diline çevirmek ve denklem kurarak sonuca ulaşmaktır.</p>
+                    
+                    <h4 class="font-bold text-slate-800 mt-4 mb-2">🚀 Adım Adım Problem Çözme Stratejisi:</h4>
+                    <ol class="list-decimal pl-5 space-y-1 mb-3 text-sm">
+                        <li>Soruyu dikkatlice oku.</li>
+                        <li>İstenen bilgiyi net olarak belirle.</li>
+                        <li>Bilinmeyene uygun bir değişken (x, 10x vb.) ver.</li>
+                        <li>Verilen bilgileri adım adım denkleme dönüştür.</li>
+                        <li>Denklemi çöz ve sonucu soru köküne göre kontrol et.</li>
+                    </ol>
+
+                    <div class="p-3 bg-slate-100 border-l-4 border-slate-400 rounded-r-lg text-sm my-3 font-medium">
+                        <strong>Örnek:</strong> "Bir sayının 3 fazlasının 2 katı 20 ise"<br>
+                        Sayı = x &nbsp;&rarr;&nbsp; 2(x + 3) = 20
+                    </div>
+                    
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Kritik Uyarı:</strong> Problemlerde işlem bilgisi kadar okuduğunu anlama becerisi de önemlidir. Sorunun tam olarak hangi değeri istediğinden emin olmadan işaretleme yapma.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">Sayı ve Kesir Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>KPSS'de her yıl en sık karşılaşacağın temel problem türüdür. Sözel ifadelerin matematiksel karşılıkları şu şekildedir:</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm">
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg"><strong>Bir sayının 4 fazlası:</strong> x + 4</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg"><strong>Bir sayının yarısı:</strong> x / 2</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg"><strong>Bir sayının 3 katı:</strong> 3x</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg"><strong>Ardışık sayılar:</strong> x, x+1, x+2</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg md:col-span-2"><strong>Ardışık çift sayılar:</strong> x, x+2, x+4</div>
+                    </div>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> Bilinmeyene doğrudan "x" demek yerine, sorunun gidişatına göre kesirlerle uğraşmamak için paydaların ortak katı bir değer ver. (Örn: Soruda 1/3 ve 1/4 geçiyorsa, paranın tamamına <strong>12x</strong> de.)
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">Yaş Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Yaş problemlerinin çözülmesini sağlayan en temel ve altın kural şudur: <strong>İki kişi arasındaki yaş farkı yıllar geçse de asla değişmez.</strong></p>
+                    
+                    <div class="p-3 bg-slate-100 border-l-4 border-slate-400 rounded-r-lg text-sm my-3 font-medium">
+                        <strong>Örnek:</strong> Ali 20, Ayşe 15 yaşındadır. Yaşları farkı 5'tir. 10 yıl sonra Ali 30, Ayşe 25 yaşında olacağından fark yine 5 kalacaktır.
+                    </div>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> Zaman grafiklerini ve denklemleri kurarken herkesin eşit miktarda yaşlandığını (veya geçmişe gidiyorsa gençleştiğini) unutma.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">İşçi ve Havuz Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p><strong>Temel Mantık:</strong> Yapılacak bir işin tamamı daima <strong>1</strong> kabul edilir. İşçilerin birim zamanda (1 günde veya 1 saatte) yaptığı iş üzerinden denklem kurulur.</p>
+                    
+                    <div class="p-3 bg-slate-100 border-l-4 border-slate-400 rounded-r-lg text-sm my-3 font-medium space-y-1">
+                        <div>• Bir işçi işin tamamını 5 günde bitiriyorsa, 1 günde işin <strong>1/5</strong>'ini yapar.</div>
+                        <div>• A işçisi tek başına 5 günde, B işçisi 10 günde bitiriyorsa;</div>
+                        <div class="pt-1 font-bold text-indigo-600">• Birlikte 1 günde: (1/5) + (1/10) = 3/10'unu bitirirler.</div>
+                    </div>
+
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Tuzak Nokta:</strong> İşçi sayısı artarsa işin bitme süresi azalır (Ters Orantı). Süreleri doğrudan toplama hatasına düşme!
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">Hareket (Hız) Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Hareket problemlerinin temeli tek bir ana formüle dayanır ve bu üçlü ilişki mutlaka eksiksiz bilinmelidir:</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-3 text-center text-sm font-semibold">
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-indigo-600">Yol = Hız × Zaman</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-slate-700">Hız = Yol / Zaman</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-slate-700">Zaman = Yol / Hız</div>
+                    </div>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> KPSS'de özellikle araçların birbirine doğru geldiği <strong>karşılaşma</strong> veya arkadaki aracın öndekini yakaladığı <strong>yetişme</strong> soru kalıpları çok sık sorulur.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-cyan-50 text-cyan-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">Yüzde Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Yüzde ifadeleri kesirli sayıların bir modellemesidir. Örn: Yüzde 20 = 20/100 = 0.20 olarak yazılır.</p>
+                    
+                    <div class="p-3 bg-slate-100 border-l-4 border-slate-400 rounded-r-lg text-sm my-3 font-medium space-y-1">
+                        <div>• 200 TL'nin %10'u &rarr; 200 × (10 / 100) = 20 TL'dir.</div>
+                        <div>• Artış ve azalış sorularında ana değerin üzerine ekleme veya çıkarma yapılır.</div>
+                        <div class="text-emerald-600 font-bold">• Örn: 100 TL'lik bir ürün %20 artarsa 120 TL olur.</div>
+                    </div>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> Soruda net bir sayı veya miktar belirtilmemişse, bilinmeyen bütüne (maaş, ürün miktarı, sınıf mevcudu vb.) her zaman <strong>100x</strong> diyerek denklemi kur.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">Kâr - Zarar Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Yüzde problemlerinin ticari uygulamasıdır ve KPSS'de doğrudan seçici soru olarak karşımıza çıkar.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-3 text-sm font-medium">
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-center">Kâr = Satış Fiyatı - Maliyet</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-center">Zarar = Maliyet - Satış Fiyatı</div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-center text-indigo-600">Kâr Yüzdesi = (Kâr / Maliyet) × 100</div>
+                    </div>
+                    <p class="text-xs text-slate-500 text-center">* Unutma, aksi belirtilmedikçe kâr veya zarar oranları daima <strong>maliyet (alış fiyatı)</strong> üzerinden hesaplanır.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">Karışım Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Karışımlarda toplam miktar ile saf madde oranı arasındaki denge kullanılır.</p>
+                    
+                    <div class="p-3 bg-slate-100 border border-slate-200 rounded-lg text-sm font-medium mb-2">
+                        Saf Madde Miktarı = Tüm Karışım × Saf Madde Yüzdesi
+                    </div>
+                    
+                    <div class="p-3 bg-white border border-slate-200 rounded-lg text-sm">
+                        <strong>Örnek:</strong> 100 gram %20'lik tuzlu su karışımında; <br>
+                        100 × (20 / 100) = <strong>20 gram tuz</strong>, geriye kalan 80 gram ise sudur.
+                    </div>
+                    
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Kritik Bilgi:</strong> Karışıma sadece su eklendiğinde saf madde (tuz/şeker vb.) miktarı değişmez, yalnızca karışımın toplam ağırlığı artar ve yüzdesi düşer. Su buharlaştırıldığında da saf madde miktarı korunur.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">Oran - Orantı Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>İki veya daha fazla oranın eşitliğine orantı denir. Karşılıklı rasyonel eşitliklerde en temel kurtarıcı silahımız <strong>İçler-Dışlar Çarpımı</strong>'dır.</p>
+                    
+                    <div class="p-4 bg-white border border-slate-200 rounded-xl text-center font-medium max-w-sm mx-auto my-2 text-base">
+                        Ifade: <span class="text-indigo-600">a / b = c / d</span> &nbsp;&nbsp;&rarr;&nbsp;&nbsp; Sonuç: <span class="text-emerald-600">a · d = b · c</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-sm">10</span>
+                        <h3 class="text-lg font-medium text-slate-800">Grafik ve Tablo Problemleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Son yıllarda ÖSYM tarafından KPSS sınavlarında sayıları sistematik olarak artırılan modern soru tarzıdır. Sınavda şu grafik türleriyle karşılaşırsın:</p>
+                    
+                    <ul class="list-disc pl-5 space-y-1 my-3 text-sm font-medium text-slate-600">
+                        <li><i class="fa-solid fa-chart-bar text-indigo-500 mr-1"></i> Sütun Grafiği</li>
+                        <li><i class="fa-solid fa-chart-pie text-emerald-500 mr-1"></i> Daire Grafiği (Daima 360° kuralı üzerinden oran kurulur)</li>
+                        <li><i class="fa-solid fa-chart-line text-amber-500 mr-1"></i> Çizgi Grafiği</li>
+                        <li><i class="fa-solid fa-table text-cyan-500 mr-1"></i> Tablo Yorumlama</li>
+                    </ul>
+                    
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-2">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Önemli:</strong> Bu soru tiplerinde yoğun işlem karmaşasından ziyade grafiği doğru okuma ve <strong>analitik yorum gücü</strong> ölçülür.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl shadow-lg border border-slate-700 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-slate-800 hover:bg-slate-700 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-yellow-500/20 text-yellow-500 flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-star"></i></span>
+                        <h3 class="text-lg font-medium text-white">KPSS Sınav Tuzakları ve Altın Formüller</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-700 bg-slate-800 text-slate-300 leading-relaxed">
+                    <h4 class="font-bold text-yellow-400 mb-2"><i class="fa-solid fa-triangle-exclamation mr-2"></i>En Sık Yapılan Kritik Hatalar:</h4>
+                    <ul class="list-disc pl-5 space-y-1 text-sm mb-4 text-slate-300">
+                        <li>Soruyu hızlı çözeceğim diye eksik veya hatalı okumak.</li>
+                        <li>Bilinmeyen değişkeni (x) yanlış veriye atamak.</li>
+                        <li>Yıllar geçse de yaş farkının sabit kalacağını unutup farkı büyütmek.</li>
+                        <li>İşçi problemlerinde çalışma sürelerini direkt düz mantıkla toplamak.</li>
+                        <li>Yüzde/Kâr-Zarar sorularında maliyet artışı ile satış fiyatı artışını karıştırmak.</li>
+                    </ul>
+
+                    <h4 class="font-bold text-teal-400 mb-2"><i class="fa-solid fa-calculator mr-2"></i>Mutlaka Ezberlenecek Sınav Formülleri:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-mono bg-slate-900 p-3 rounded-lg text-slate-300">
+                        <div>• Yol = Hız × Zaman</div>
+                        <div>• Kâr = Satış - Maliyet</div>
+                        <div>• Yüzde = (Parça / Bütün) × 100</div>
+                        <div>• Orantı: a/b = c/d &rArr; ad = bc</div>
+                    </div>
+                    
+                    <p class="text-xs text-indigo-300 mt-4 italic font-medium"><i class="fa-solid fa-bullseye mr-1"></i> KPSS Ön Lisans ve Lisans sınavlarında problem sorularının çok büyük bir kısmı doğrudan bu kalıplar ve kurallar üzerine inşa edilir.</p>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="matematik-problemler" data-subject="matematik" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none shadow-sm hover:shadow">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../turkce/turkce.js"></script>
+</body>
+</html>

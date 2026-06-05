@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yer Şekilleri | Coğrafya Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../turkce/turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-house w-6"></i> Dashboard</a>
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="../turkce/turkce.html" class="sidebar-link"><i class="fa-solid fa-book w-6 text-slate-400"></i> Türkçe</a>
+            <a href="../matematik/matematik.html" class="sidebar-link"><i class="fa-solid fa-calculator w-6 text-slate-400"></i> Matematik</a>
+            <a href="../tarih/tarih.html" class="sidebar-link"><i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih</a>
+            <a href="cografya.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;"><i class="fa-solid fa-earth-europe w-6" style="color: #4f46e5;"></i> Coğrafya</a>
+            <a href="../vatandaslik/vatandaslik.html" class="sidebar-link"><i class="fa-solid fa-scale-balanced w-6 text-slate-400"></i> Vatandaşlık</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="cografya.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Coğrafya Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Yer Şekilleri</h2>
+                    <p class="text-sm text-slate-500">Dağlar, ovalar, platolar ve akarsular</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <!-- 1. GİRİŞ -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">📚 Yer Şekilleri Konusuna Giriş</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Yer şekilleri; iç ve dış kuvvetlerin etkisiyle oluşan doğal yeryüzü şekilleridir.</p>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>KPSS'de yer şekilleri konusu:</strong> Dağlar, Ovalar, Platolar, Vadiler, Karstik şekiller, Kıyı tipleri, Akarsu şekilleri, Buzul şekilleri başlıklarından soru getirir.
+                        </div>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Türkiye yer şekilleri KPSS'nin en sevdiği konulardan biridir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. İÇ KUVVETLER -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">🌋 İç Kuvvetler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Yeryüzünü yükselten kuvvetlerdir.</p>
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">İç Kuvvet</th>
+                                    <th class="border border-slate-200 p-2 text-left">Sonucu</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Orojenez</td>
+                                    <td class="border border-slate-200 p-2">Dağ oluşumu</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Epirojenez</td>
+                                    <td class="border border-slate-200 p-2">Kıta oluşumu</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Volkanizma</td>
+                                    <td class="border border-slate-200 p-2">Volkanik şekiller</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Deprem</td>
+                                    <td class="border border-slate-200 p-2">Kırılmalar</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Orojenez = Dağ oluşumu. <br>
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Epirojenez = Kıtasal yükselme ve alçalma.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. DAĞLAR -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">⛰️ Dağlar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Yüksek ve engebeli yer şekilleridir. Türkiye'de dağlar genellikle doğu-batı doğrultusunda uzanır.</p>
+                        
+                        <h4 class="font-semibold text-slate-800">Dağ Türleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Kıvrım Dağları</li>
+                            <li>Kırık Dağlar</li>
+                            <li>Volkanik Dağlar</li>
+                        </ul>
+                        
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Volkanik Dağlar:</strong> Ağrı, Erciyes, Hasan, Nemrut, Süphan.
+                        </div>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Ağrı Dağı Türkiye'nin en yüksek dağıdır (5137 m).
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. OVALAR -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏞️ Ovalar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Çevresine göre alçakta kalan düz alanlardır.</p>
+                        
+                        <h4 class="font-semibold text-slate-800">Oluşumlarına Göre:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Tektonik Ovalar</li>
+                            <li>Delta Ovaları</li>
+                            <li>Karstik Ovalar</li>
+                        </ul>
+                        
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnekler:</strong> Çukurova, Bafra Ovası, Çarşamba Ovası.
+                        </div>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Delta ovaları tarım açısından çok verimlidir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. PLATOLAR -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">🟫 Platolar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Akarsular tarafından yarılmış yüksek düzlüklerdir. Türkiye'de plato alanları oldukça geniştir.</p>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnekler:</strong> Haymana, Bozok, Obruk, Uzunyayla.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. VADİLER -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏔️ Vadiler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li><strong>Çentik Vadi:</strong> Karadeniz Bölgesi.</li>
+                            <li><strong>Kanyon Vadi:</strong> Akdeniz Bölgesi.</li>
+                            <li><strong>Tabanlı Vadi:</strong> Eğim azdır.</li>
+                            <li><strong>Asimetrik Vadi:</strong> Yamaçlardan biri daha diktir.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. KARSTİK ŞEKİLLER -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">🕳️ Karstik Şekiller</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Kalker, jips ve kaya tuzunun çözünmesiyle oluşur.</p>
+                        
+                        <h4 class="font-semibold text-slate-800">Dış Karstik Şekiller:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Lapya</li>
+                            <li>Dolin</li>
+                            <li>Uvala</li>
+                            <li>Polye</li>
+                        </ul>
+
+                        <h4 class="font-semibold text-slate-800">İç Karstik Şekiller:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Mağara</li>
+                            <li>Sarkıt</li>
+                            <li>Dikit</li>
+                            <li>Sütun</li>
+                        </ul>
+
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            Karstik şekiller en fazla Akdeniz Bölgesi'nde görülür.
+                        </div>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Antalya çevresi KPSS'de sık sorulur.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. AKARSU ŞEKİLLERİ -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">🌊 Akarsuların Oluşturduğu Şekiller</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <h4 class="font-semibold text-slate-800">Aşındırma Şekilleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Vadi</li>
+                            <li>Kırgıbayır</li>
+                            <li>Dev kazanı</li>
+                            <li>Peribacaları</li>
+                        </ul>
+
+                        <h4 class="font-semibold text-slate-800">Birikim Şekilleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Delta Ovası</li>
+                            <li>Birikinti Konisi</li>
+                            <li>Dağ Eteği Ovası</li>
+                            <li>Taban Seviyesi Ovası</li>
+                        </ul>
+
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Peribacaları:</strong> Nevşehir - Kapadokya.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. KIYI TİPLERİ -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏖️ Kıyı Tipleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">Kıyı Tipi</th>
+                                    <th class="border border-slate-200 p-2 text-left">Özellik</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Boyuna</td>
+                                    <td class="border border-slate-200 p-2">Karadeniz</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Enine</td>
+                                    <td class="border border-slate-200 p-2">Ege</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Ria</td>
+                                    <td class="border border-slate-200 p-2">İstanbul ve Çanakkale Boğazı</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Dalmaçya</td>
+                                    <td class="border border-slate-200 p-2">Ters eğimli kıyılar</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Fiyort</td>
+                                    <td class="border border-slate-200 p-2">Buzul vadileri</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Türkiye'de fiyort ve skayer kıyı tipi yoktur.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. BUZUL ŞEKİLLERİ -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">10</span>
+                        <h3 class="text-lg font-medium text-slate-800">❄️ Buzulların Oluşturduğu Şekiller</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <h4 class="font-semibold text-slate-800">Aşındırma Şekilleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Sirk</li>
+                            <li>Tekne Vadi</li>
+                        </ul>
+
+                        <h4 class="font-semibold text-slate-800">Birikim Şekilleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Moren</li>
+                        </ul>
+
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Türkiye'de buzul şekilleri:</strong> Ağrı, Kaçkar, Cilo-Sat Dağları.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. TÜRKİYE YER ŞEKİLLERİ ÖZELLİKLERİ -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">11</span>
+                        <h3 class="text-lg font-medium text-slate-800">🇹🇷 Türkiye Yer Şekillerinin Genel Özellikleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Ortalama yükselti fazladır.</li>
+                            <li>Batıdan doğuya yükselti artar.</li>
+                            <li>Dağlar doğu-batı yönlü uzanır.</li>
+                            <li>Engebelilik fazladır.</li>
+                            <li>Kısa akarsular yaygındır.</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Bu bilgiler KPSS'de doğrudan sorulabilir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. ÖZET -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">12</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏆 KPSS İçin Ezberlenmesi Gerekenler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2 font-medium">
+                            <li>⭐ Ağrı Dağı = En yüksek dağ</li>
+                            <li>⭐ Çukurova = En büyük delta ovası</li>
+                            <li>⭐ Kapadokya = Peribacaları</li>
+                            <li>⭐ Akdeniz = Karstik şekiller</li>
+                            <li>⭐ Ege = Enine kıyılar</li>
+                            <li>⭐ Karadeniz = Boyuna kıyılar</li>
+                            <li>⭐ Türkiye'de fiyort yoktur</li>
+                            <li>⭐ Türkiye'nin ortalama yükseltisi fazladır</li>
+                        </ul>
+                        <div class="mt-4 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm">
+                            <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i><strong>Önemli Not:</strong> Yer şekilleri konusu KPSS Coğrafya'da her yıl soru gelen ve Türkiye coğrafyasının temelini oluşturan konulardan biridir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="cografya-yer-sekilleri" data-subject="cografya" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../turkce/turkce.js"></script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cümlede Anlam | Türkçe Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link">
+                <i class="fa-solid fa-house w-6"></i> Dashboard
+            </a>
+            
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="turkce.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;">
+                <i class="fa-solid fa-book w-6" style="color: #4f46e5;"></i> Türkçe
+            </a>
+            <a href="../matematik/matematik.html" class="sidebar-link">
+                <i class="fa-solid fa-calculator w-6 text-slate-400"></i> Matematik
+            </a>
+            <a href="../tarih/tarih.html" class="sidebar-link">
+                <i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih
+            </a>
+            <a href="../cografya/cografya.html" class="sidebar-link">
+                <i class="fa-solid fa-earth-europe w-6 text-slate-400"></i> Coğrafya
+            </a>
+            <a href="../vatandaslik/vatandaslik.html" class="sidebar-link">
+                <i class="fa-solid fa-scale-balanced w-6 text-slate-400"></i> Vatandaşlık
+            </a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="turkce.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Türkçe Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Cümlede Anlam</h2>
+                    <p class="text-sm text-slate-500">Neden-sonuç, amaç-sonuç ve anlatım özellikleri</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">🧠 Öznel ve Nesnel Yargılar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p><strong>Öznel Yargı:</strong> Kişiden kişiye değişen yargıdır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Bu film çok güzeldi."</p>
+                        </div>
+                        <hr class="border-slate-200">
+                        <div>
+                            <p><strong>Nesnel Yargı:</strong> Kanıtlanabilir yargıdır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Türkiye'nin başkenti Ankara'dır."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Yorum varsa genellikle özneldir.
+                        </div>
+                        <div class="mt-2 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-thumbtack mr-2 text-blue-500"></i>Ölçülebilir bilgi &rarr; nesnel
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">🔗 Neden - Sonuç Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir olayın hangi sebeple gerçekleştiğini bildirir.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Yağmur yağdığı için maça gidemedik."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Çünkü, için, dolayı &rarr; neden-sonuç ipucu
+                        </div>
+                        <div class="mt-2 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-thumbtack mr-2 text-blue-500"></i>Sebep + sonuç birlikte bulunur
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">🎯 Amaç - Sonuç Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir işin hangi amaçla yapıldığını anlatır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Başarılı olmak için çok çalıştı."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Amaç henüz gerçekleşmemiştir.
+                        </div>
+                        <div class="mt-2 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-thumbtack mr-2 text-blue-500"></i>"İçin" hem amaç hem neden olabilir &rarr; dikkat
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">⚠️ Koşul (Şart) Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir durumun gerçekleşmesi başka bir şarta bağlıdır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Çalışırsan kazanırsın."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>ise, -se/-sa &rarr; şart anlamı
+                        </div>
+                        <div class="mt-2 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-thumbtack mr-2 text-blue-500"></i>Şart gerçekleşirse sonuç olur
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">⚖️ Karşılaştırma Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>İki varlık veya durum kıyaslanır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Bu yıl geçen yıldan daha verimli geçti."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>kadar, daha, en &rarr; karşılaştırma
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">📖 Tanım Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir kavramın ne olduğunu açıklar.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Roman, yaşanmış ya da yaşanabilecek olayları anlatan yazı türüdür."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>"Nedir?" sorusunun cevabı olur
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">🔮 Tahmin ve Olasılık</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p><strong>Tahmin:</strong> Kesin olmayan yargıdır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Bugün bize uğrayabilir."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>galiba, sanırım, olabilir &rarr; olasılık
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">🧩 Varsayım Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Gerçekleşmemiş bir durumu olmuş gibi kabul etmektir.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Tut ki sınavı kazanamadın."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Diyelim ki, tut ki &rarr; varsayım
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">💡 Öneri Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir konuda yol göstermedir.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Bol bol soru çözmelisin."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Tavsiye içerir
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">10</span>
+                        <h3 class="text-lg font-medium text-slate-800">📝 Eleştiri Cümlesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Bir eserin veya kişinin olumlu/olumsuz yönünü belirtir.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Yazar olayları yüzeysel anlatmış."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Olumlu da olabilir olumsuz da
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">11</span>
+                        <h3 class="text-lg font-medium text-slate-800">🗣️ Doğrudan ve Dolaylı Anlatım</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p><strong>Doğrudan:</strong> Söz aynen aktarılır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Yarın geleceğim," dedi.</p>
+                        </div>
+                        <hr class="border-slate-200">
+                        <div>
+                            <p><strong>Dolaylı:</strong> Söz değiştirilerek aktarılır.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: Yarın geleceğini söyledi.</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Tırnak işareti genellikle doğrudan anlatımdır
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">12</span>
+                        <h3 class="text-lg font-medium text-slate-800">❤️ Duygu Bildiren Cümleler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div>
+                            <p>Sevinç, pişmanlık, özlem, şaşırma gibi duygular içerir.</p>
+                            <p class="text-sm bg-white p-3 rounded border-l-2 border-red-300 italic text-slate-600 mt-2">Örnek: "Keşke onu kırmasaydım."</p>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded border border-yellow-200 text-sm font-medium">
+                            <i class="fa-solid fa-star mr-2 text-yellow-500"></i>Keşke &rarr; pişmanlık
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold text-sm">13</span>
+                        <h3 class="text-lg font-medium text-slate-800">🚨 KPSS İçin Kritik Noktalar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2 text-sm">
+                            <li><strong>Amaç - neden farkı çok sorulur</strong></li>
+                            <li><strong>Öznel - nesnel her yıl gelir</strong></li>
+                            <li><strong>Koşul cümleleri dikkat ister</strong></li>
+                            <li><strong>Tahmin - varsayım karıştırılır</strong></li>
+                            <li><strong>Eleştiri cümlesi olumlu da olabilir</strong></li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-thumbtack mr-2 text-blue-500"></i>KPSS'de cümlede anlam genellikle paragrafla birlikte gelir
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="turkce-cumlede-anlam" data-subject="turkce" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="turkce.js"></script>
+</body>
+</html>

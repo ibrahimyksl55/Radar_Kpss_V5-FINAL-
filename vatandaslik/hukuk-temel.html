@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hukukun Temelleri | Vatandaşlık Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../turkce/turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-house w-6"></i> Dashboard</a>
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="../turkce/turkce.html" class="sidebar-link"><i class="fa-solid fa-book w-6 text-slate-400"></i> Türkçe</a>
+            <a href="../matematik/matematik.html" class="sidebar-link"><i class="fa-solid fa-calculator w-6 text-slate-400"></i> Matematik</a>
+            <a href="../tarih/tarih.html" class="sidebar-link"><i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih</a>
+            <a href="../cografya/cografya.html" class="sidebar-link"><i class="fa-solid fa-earth-europe w-6 text-slate-400"></i> Coğrafya</a>
+            <a href="vatandaslik.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;"><i class="fa-solid fa-scale-balanced w-6" style="color: #4f46e5;"></i> Vatandaşlık</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="vatandaslik.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Vatandaşlık Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Hukukun Temelleri</h2>
+                    <p class="text-sm text-slate-500">Toplum düzeni, kaynaklar ve yaptırım türleri</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">📚 Hukuk Nedir ve Toplumu Düzenleyen Kurallar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p><strong>Hukuk;</strong> toplum düzenini sağlamak amacıyla devlet tarafından konulan ve uyulması zorunlu kurallar bütünüdür. Hukuk kurallarına uyulmaması halinde devlet yaptırım uygular.</p>
+                        
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">Kural Türü</th>
+                                    <th class="border border-slate-200 p-2 text-left">Özelliği</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="border border-slate-200 p-2">Din Kuralları</td><td class="border border-slate-200 p-2">İlahi kaynaklıdır. Yaptırımı manevidir.</td></tr>
+                                <tr><td class="border border-slate-200 p-2">Ahlak Kuralları</td><td class="border border-slate-200 p-2">Vicdani yaptırımlıdır. (Manevi)</td></tr>
+                                <tr><td class="border border-slate-200 p-2">Görgü Kuralları</td><td class="border border-slate-200 p-2">Toplumsal nezaket kurallarıdır. (Manevi)</td></tr>
+                                <tr><td class="border border-slate-200 p-2 font-semibold">Hukuk Kuralları</td><td class="border border-slate-200 p-2 font-semibold">Devlet gücüyle desteklenir. Yaptırımı maddidir.</td></tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ KPSS'de hukuk kurallarını diğerlerinden ayıran en temel farkın "devlet gücü (maddi yaptırım)" olduğu sıkça sorulmaktadır.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">⚡ Hukuk Kurallarının Özellikleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Toplum düzenini sağlar.</li>
+                        <li>Devlet tarafından konulur.</li>
+                        <li>Uyulması zorunludur.</li>
+                        <li>Yaptırımı vardır.</li>
+                        <li>Geneldir.</li>
+                        <li>Süreklidir.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">🔨 Hukukta Yaptırım (Müeyyide) Türleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">Yaptırım Türü</th>
+                                    <th class="border border-slate-200 p-2 text-left">Açıklama</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="border border-slate-200 p-2 font-medium">Ceza</td><td class="border border-slate-200 p-2">Kanuna aykırı fiile uygulanan hürriyeti bağlayıcı veya adli para cezası.</td></tr>
+                                <tr><td class="border border-slate-200 p-2 font-medium">Cebri İcra</td><td class="border border-slate-200 p-2">Borcunu yerine getirmeyenin borcunu devlet zoruyla ödemesi.</td></tr>
+                                <tr><td class="border border-slate-200 p-2 font-medium">Tazminat</td><td class="border border-slate-200 p-2">Verilen zararın (maddi veya manevi) ödetilmesi/giderilmesi.</td></tr>
+                                <tr><td class="border border-slate-200 p-2 font-medium">İptal</td><td class="border border-slate-200 p-2">Hukuka aykırı idari işlemin kaldırılması.</td></tr>
+                                <tr><td class="border border-slate-200 p-2 font-medium">Hükümsüzlük</td><td class="border border-slate-200 p-2">İşlemin geçersiz sayılması (Örn: Sözleşmenin geçersiz olması).</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">📖 Hukukun Kaynakları</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h4 class="font-semibold text-slate-800">Asli Kaynaklar (Bağlayıcı)</h4>
+                            <ul class="list-disc pl-5 mt-2 space-y-1 text-sm text-slate-600">
+                                <li>Anayasa</li>
+                                <li>Kanun</li>
+                                <li>Cumhurbaşkanlığı Kararnamesi</li>
+                                <li>Yönetmelik</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-800">Yardımcı Kaynaklar (Bağlayıcı Değil)</h4>
+                            <ul class="list-disc pl-5 mt-2 space-y-1 text-sm text-slate-600">
+                                <li>Yargı kararları (İçtihatlar)</li>
+                                <li>Bilimsel görüşler (Doktrin)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                        <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Hukuk normları hiyerarşisinde en üstün hukuk kaynağı ANAYASA'dır.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">⚖️ Hukuk Dalları (Kamu ve Özel)</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h4 class="font-semibold text-slate-800">Kamu Hukuku</h4>
+                            <ul class="list-disc pl-5 mt-2 space-y-1 text-sm text-slate-600">
+                                <li>Anayasa Hukuku</li>
+                                <li>İdare Hukuku</li>
+                                <li>Ceza Hukuku</li>
+                                <li>Vergi Hukuku</li>
+                                <li>Devletler Genel Hukuku</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-800">Özel Hukuk</h4>
+                            <ul class="list-disc pl-5 mt-2 space-y-1 text-sm text-slate-600">
+                                <li>Medeni Hukuk</li>
+                                <li>Borçlar Hukuku</li>
+                                <li>Ticaret Hukuku</li>
+                                <li>Devletler Özel Hukuku</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text-sm bg-white p-3 rounded border-l-2 border-purple-300 italic text-slate-600 mt-4">
+                        <strong>Not:</strong> Devlet taraflardan biri ise ve üstün konumdaysa genellikle Kamu Hukuku söz konusudur. Eşitler arası ilişkiler ise Özel Hukuk'tur.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">👤 Hak ve Kişilik Kavramları</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p><strong>Hak:</strong> Hukuk düzeninin kişilere tanıdığı yetkidir. (Örn: Mülkiyet hakkı, eğitim hakkı, seçme hakkı vb. Mutlak ve Nispi olarak ikiye ayrılır.)</p>
+                        <hr class="border-slate-200">
+                        <h4 class="font-semibold text-slate-800">Kişilik Türleri:</h4>
+                        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600">
+                            <li><strong>Gerçek Kişi:</strong> İnsanlardır. Kişilik <em>sağ ve tam doğumla</em> başlar.</li>
+                            <li><strong>Tüzel Kişi:</strong> Kanunun tanıdığı kişi toplulukları (Dernek, şirket) veya mal topluluklarıdır (Vakıf).</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Gerçek kişiliğin başlangıcı olan "sağ ve tam doğum" şartı KPSS'de klasik bir sorudur.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏛️ Temel Hukuk Dallarının İçeriği</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-3 text-sm text-slate-600">
+                            <li><strong>Medeni Hukuk:</strong> Kişiler Hukuku, Aile Hukuku (Evlenme vb.), Miras Hukuku ve Eşya Hukuku alt dallarından oluşur.</li>
+                            <li><strong>Ceza Hukuku:</strong> Suç ve cezaları düzenler. En temel ilkesi <em>"Suçta ve Cezada Kanunilik İlkesi"</em>dir (Kanunsuz suç ve ceza olmaz).</li>
+                            <li><strong>İdare Hukuku:</strong> Devletin yürütme faaliyetlerini düzenler. (Valilik, Kaymakamlık vb.) İdarenin tüm işlemleri yargı denetimine tabidir.</li>
+                            <li><strong>Uluslararası Hukuk:</strong> 
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li><em>Devletler Genel Hukuku:</em> Devletler arası ilişkileri düzenler.</li>
+                                    <li><em>Devletler Özel Hukuku:</em> Yabancılık unsuru taşıyan özel hukuk ilişkilerini düzenler.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ "Kanunsuz suç ve ceza olmaz" ilkesi KPSS'nin favori sorularındandır.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">📝 KPSS Çıkmış Soru Mantığı</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <div class="p-4 bg-blue-50 border-l-4 border-blue-400 rounded-r-lg text-sm">
+                            <strong>Soru:</strong> Toplum düzenini sağlamak amacıyla devlet tarafından konulan kurallar bütününe ne denir?<br>
+                            <strong>Cevap:</strong> Hukuk
+                        </div>
+                        <div class="p-4 bg-blue-50 border-l-4 border-blue-400 rounded-r-lg text-sm">
+                            <strong>Soru:</strong> En üstün hukuk normu hangisidir?<br>
+                            <strong>Cevap:</strong> Anayasa
+                        </div>
+                        <div class="p-4 bg-blue-50 border-l-4 border-blue-400 rounded-r-lg text-sm">
+                            <strong>Soru:</strong> Kanunsuz suç ve ceza olmaz ilkesi hangi hukuk dalına aittir?<br>
+                            <strong>Cevap:</strong> Ceza Hukuku
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏆 KPSS İçin Ezberlenmesi Gereken Altın Bilgiler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2 font-medium">
+                            <li>⭐ En üstün hukuk normu ANAYASA'dır.</li>
+                            <li>⭐ Hukuk kurallarının yaptırımı maddidir.</li>
+                            <li>⭐ Kişilik sağ ve tam doğumla başlar.</li>
+                            <li>⭐ Kanunsuz suç ve ceza olmaz.</li>
+                            <li>⭐ Kamu hukuku - Özel hukuk ayrımını bil.</li>
+                            <li>⭐ Tazminat, cebri icra ve iptal yaptırım türleridir.</li>
+                            <li>⭐ Gerçek kişi = İnsan</li>
+                            <li>⭐ Tüzel kişi = Şirket, dernek, vakıf</li>
+                            <li>⭐ Doktrin ve içtihat yardımcı hukuk kaynaklarıdır.</li>
+                            <li>⭐ Devlet taraflardan biri ise çoğunlukla kamu hukuku uygulanır.</li>
+                        </ul>
+                        <div class="mt-4 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm">
+                            <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i><strong>Önemli Not:</strong> KPSS Ön Lisans Vatandaşlık'ta Hukukun Temelleri konusu, Anayasa'ya giriş niteliğindedir ve hemen her yıl 1-2 soru potansiyeli taşır.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="vatandaslik-hukuk" data-subject="vatandaslik" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../turkce/turkce.js"></script>
+</body>
+</html>

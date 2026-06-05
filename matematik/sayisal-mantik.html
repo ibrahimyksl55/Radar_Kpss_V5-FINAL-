@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayısal Mantık | Matematik Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../turkce/turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-house w-6"></i> Dashboard</a>
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="../turkce/turkce.html" class="sidebar-link"><i class="fa-solid fa-book w-6 text-slate-400"></i> Türkçe</a>
+            <a href="matematik.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;"><i class="fa-solid fa-calculator w-6" style="color: #4f46e5;"></i> Matematik</a>
+            <a href="../tarih/tarih.html" class="sidebar-link"><i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih</a>
+            <a href="../cografya/cografya.html" class="sidebar-link"><i class="fa-solid fa-earth-europe w-6 text-slate-400"></i> Coğrafya</a>
+            <a href="../vatandaslik/vatandaslik.html" class="sidebar-link"><i class="fa-solid fa-scale-balanced w-6 text-slate-400"></i> Vatandaşlık</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="matematik.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Matematik Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Sayısal Mantık</h2>
+                    <p class="text-sm text-slate-500">Şifreleme, örüntü, grafik ve şekil yeteneği</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">Sayısal Mantık Nedir?</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Sayısal mantık; verilen sayısal veya görsel verilerden hareket ederek mantıksal çıkarımlar yapmayı amaçlayan soru türüdür.</p>
+                    
+                    <div class="p-4 bg-white border border-slate-200 rounded-lg text-sm my-3 font-medium space-y-1">
+                        <span class="text-indigo-600 font-bold">🎯 KPSS'de Genellikle Karşılaşılan Başlıklar:</span>
+                        <ul class="list-disc pl-5 space-y-1 mt-1 text-slate-600">
+                            <li>Sayı dizileri ve sayı bulmacaları</li>
+                            <li>Şekil örüntüleri ve döndürme</li>
+                            <li>Tablo yorumlama ve veri analizleri</li>
+                            <li>Mantıksal ilişkiler ve şifreleme mekanizmaları</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> Bu konuda yoğun işlem bilgisinden çok dikkat, odaklanma ve veriler arasında doğru ilişki kurma becerisi ölçülür.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">Sayısal Mantık Çözüm Tekniği</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Soruları hatasız ve hızlı çözmek için sistematik bir strateji izlemek hayati önem taşır:</p>
+                    
+                    <ol class="list-decimal pl-5 space-y-2 my-3 text-sm font-medium text-slate-600">
+                        <li>Verilen tüm yönergeleri ve öncülleri dikkatle oku.</li>
+                        <li>Metni zihinde tutmak yerine mutlaka bir <span class="text-indigo-600">tablo veya şema</span> oluştur.</li>
+                        <li>Düzenli tekrar eden veya ardışık ilerleyen gizli kuralları bul.</li>
+                        <li>Soruda verilen kesin bilgileri tabloya hemen yerleştir.</li>
+                        <li>İşlemleri acele etmeden, adım adım ilerlet.</li>
+                        <li>Bulduğun sonuçları şıkları kontrol ederek doğrula.</li>
+                    </ol>
+
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Kritik Uyarı:</strong> Soruyu kağıt üzerinde görselleştirmeden, sadece zihinden çözmeye çalışmak sınav stresinde hata oranını ciddi oranda artırır.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">Sayı Dizileri ve Örüntü Bulma</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Sayısal mantık soruları genellikle standart formüllerle çözülmez. Verilen ilk 2 veya 3 örnekteki örüntüyü (artış miktarı, azalış, çarpma veya şeklin dönme yönü) keşfetmek gerekir.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-3">
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-sm">
+                            <span class="font-bold text-indigo-600">Örnek 1:</span> <span class="font-mono bg-slate-100 px-1 rounded">2 - 4 - 6 - 8 - ?</span><br>
+                            <span class="text-xs text-slate-500">Kural: +2 artıyor. Cevap: 10</span>
+                        </div>
+                        <div class="p-3 bg-white border border-slate-200 rounded-lg text-sm">
+                            <span class="font-bold text-indigo-600">Örnek 2:</span> <span class="font-mono bg-slate-100 px-1 rounded">3 - 6 - 12 - 24 - ?</span><br>
+                            <span class="text-xs text-slate-500">Kural: ×2 katlanıyor. Cevap: 48</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-4">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Altın Kural:</strong> Bir kural bulduğunda, heyecanlanıp hemen soruya geçme. Mutlaka verilen <strong>ikinci örnekte</strong> de o kuralı test et. Eğer kural tüm adımlara uyuyorsa, soruyu çözmeye başla.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">Tablo ve Veri Analizi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Verilen ham tablolar analitik bir yaklaşımla yorumlanarak kesin sonuçlar çıkarılır.</p>
+                    
+                    <div class="overflow-x-auto my-3 border border-slate-200 rounded-lg bg-white shadow-sm max-w-sm">
+                        <table class="w-full text-sm text-center border-collapse">
+                            <thead>
+                                <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                    <th class="p-3 border-r border-slate-200">Ay</th>
+                                    <th class="p-3">Satış Miktarı</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-slate-600">
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Ocak</td><td class="p-2">120</td></tr>
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Şubat</td><td class="p-2">150</td></tr>
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Mart</td><td class="p-2">180</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="p-3 bg-slate-100 border-l-4 border-slate-400 rounded-r-lg text-sm my-3 font-medium">
+                        <strong>Örnek Çıkarım:</strong> Ocak - Mart dönemindeki toplam satış miktarı:<br>
+                        <span class="text-indigo-600">120 + 150 + 180 = 450</span> birimdir.
+                    </div>
+
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Önemli Trend:</strong> Grafik ve tablo okuma tabanlı çoklu soru kalıpları son yıllarda KPSS matematik testinde sistematik olarak artış göstermektedir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">Şekil ve Desen Soruları</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Geometrik şekiller, semboller veya matrisler arasındaki değişim kuralları incelenir.</p>
+                    
+                    <div class="p-3 bg-white border border-slate-200 rounded-lg text-sm my-2 font-medium">
+                        📐 <strong>Kenar - Sayı İlişkisi Örneği:</strong><br>
+                        Kare &rarr; 4 Kenar &nbsp;|&nbsp; Beşgen &rarr; 5 Kenar &nbsp;|&nbsp; Altıgen &rarr; 6 Kenar
+                    </div>
+                    <p class="text-sm mt-2">Bu soru kalıplarında şekiller üzerinde saat yönünde/tersinde <strong>döndürme, simetri alma, parça ekleme veya çıkarma</strong> kuralları uygulanır.</p>
+                    
+                    <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 mr-2"></i> <strong>Kritik Nokta:</strong> Şekildeki boyalı bölgeler, küçük noktalar veya köşe ayrıntıları gibi mikro detayları asla gözden kaçırma.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-cyan-50 text-cyan-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">Sıralama ve Karşılaştırma</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Sayılar, yaşlar, boylar veya nesneler sözel ipuçlarından yararlanılarak belirli kurallara göre büyüklük-küçüklük sırasına dizilir.</p>
+                    
+                    <div class="p-3 bg-slate-100 border border-slate-200 rounded-lg text-sm font-mono my-2 max-w-xs">
+                        Eğer: <span class="text-indigo-600 font-bold">A > B</span> ve <span class="text-indigo-600 font-bold">B > C</span> ise<br>
+                        Doğal Sonuç: <span class="text-emerald-600 font-bold">A > C</span> olur.
+                    </div>
+                    <p class="text-sm mt-2">Metindeki karmaşık ifadeleri basitleştirmek adına daima eşitsizlik sembollerini (<, >, =) tek yönlü olarak kağıda aktar.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">Tablo Kurma Tekniği</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Karışık, dolaylı ve iç içe geçmiş sözel verileri sadeleştirmek ve olasılıkları görmek için matris tablo şablonu kullanılır:</p>
+                    
+                    <div class="overflow-x-auto my-3 border border-slate-200 rounded-lg bg-white shadow-sm max-w-md">
+                        <table class="w-full text-sm text-center border-collapse">
+                            <thead>
+                                <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                    <th class="p-3 border-r border-slate-200">Kişi / Öncül</th>
+                                    <th class="p-3 border-r border-slate-200">1. Seçenek</th>
+                                    <th class="p-3 border-r border-slate-200">2. Seçenek</th>
+                                    <th class="p-3">3. Seçenek</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-slate-600">
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Ali</td><td class="p-2 border-r border-slate-200"></td><td class="p-2 border-r border-slate-200"></td><td class="p-2"></td></tr>
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Ayşe</td><td class="p-2 border-r border-slate-200"></td><td class="p-2 border-r border-slate-200"></td><td class="p-2"></td></tr>
+                                <tr><td class="p-2 border-r border-slate-200 font-medium">Mehmet</td><td class="p-2 border-r border-slate-200"></td><td class="p-2 border-r border-slate-200"></td><td class="p-2"></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="p-4 bg-sky-50 border-l-4 border-sky-400 rounded-r-lg text-sm mt-3 text-slate-800">
+                        <i class="fa-solid fa-circle-info text-sky-500 mr-2"></i> <strong>Unutma:</strong> Bilgileri görselleştirmek sınav anında işlem hatası yapma ve olasılıkları atlama payını sıfıra indirir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">Grafik Yorumlama</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Çizgi, sütun ve daire grafiklerinden ham verilerin okunması işlemine dayanır. Grafik sorularında en çok şu işlemler istenir:</p>
+                    
+                    <ul class="list-disc pl-5 space-y-1 my-2 text-sm font-medium text-slate-600">
+                        <li>Değerlerin genel toplamını bulma</li>
+                        <li>Veriler arası farkı veya artış/azalış oranını çıkarma</li>
+                        <li>Daire grafiklerinde oran kurma <span class="text-indigo-600 font-bold">(360° = Tamamı kuralı)</span></li>
+                        <li>Yıllara veya kategorilere göre karşılaştırma yapma</li>
+                    </ul>
+
+                    <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm mt-3">
+                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> <strong>Sınav Tüyosu:</strong> Karmaşık formüller yerine, grafiklerde tamamen temel matematiksel oran-orantı ve yorumlama gücü ön plandadır.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">Mantıksal Çıkarım Kuralları</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Küme veya önerme mantığına dayalı çıkarımlar yapılarak kesin yargılara ulaşılır.</p>
+                    
+                    <div class="p-3 bg-white border border-slate-200 rounded-lg text-sm my-2 space-y-1">
+                        <div>📌 <strong>Örnek Klasik Önerme Mantığı:</strong> "Tüm A'lar B'dir. Tüm B'ler C'dir." &rarr; <span class="text-emerald-600 font-bold">Sonuç: Tüm A'lar C'dir.</span></div>
+                        <div class="pt-1">📌 <strong>Örnek Koşul Mantığı:</strong> "Ali gruptaki en yüksek puanı almıştır." &rarr; <span class="text-indigo-600 font-bold">Sonuç: Ali gruptaki herkesten daha yüksek puanlıdır.</span></div>
+                    </div>
+                    <p class="text-sm mt-2">Soru kökünde yer alan <strong>kesin bilgi</strong> ile senin kendi yaptığın kişisel <strong>yorumları</strong> daima birbirinden ayrı tut.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-sm">10</span>
+                        <h3 class="text-lg font-medium text-slate-800">⚠️ KPSS'de En Sık Yapılan Hatalar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p class="mb-2">Adayların sayısal mantık testinde en çok puan kaybettiği popüler sınav tuzakları şunlardır:</p>
+                    
+                    <ul class="list-disc pl-5 space-y-1 text-sm font-medium text-red-600">
+                        <li>Tablo veya şema kurmadan, zihinden işlem yaparak çözmeye çalışmak</li>
+                        <li>Öncüllerde yer alan küçük ama kritik bir ipucunu gözden kaçırmak</li>
+                        <li>Şekil ve desen sorularında yön ve açı değişimlerini fark etmemek</li>
+                        <li>Grafiklerde dikey ve yatay eksen başlıklarını eksik/yanlış okumak</li>
+                        <li>Soru metninde kesin olmayan ihtimalli bir bilgiyi, kesin doğru kabul etmek</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl shadow-lg border border-slate-700 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-slate-800 hover:bg-slate-700 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-yellow-500/20 text-yellow-500 flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-star"></i></span>
+                        <h3 class="text-lg font-medium text-white">🏆 KPSS İçin Altın Kurallar</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-700 bg-slate-800 text-slate-300 leading-relaxed">
+                    <ul class="list-disc pl-5 space-y-2 text-sm text-slate-200 font-medium">
+                        <li><span class="text-yellow-400 font-bold">Her zaman tablo oluştur:</span> Görsel netlik kazandırır.</li>
+                        <li><span class="text-yellow-400 font-bold">Önce kesin bilgiler:</span> Tabloyu oluştururken ilk olarak net verileri yerleştir.</li>
+                        <li><span class="text-yellow-400 font-bold">Eksenleri ve Başlıkları Oku:</span> Grafik sorularında eksenlerin birimlerine mutlaka bak.</li>
+                        <li><span class="text-yellow-400 font-bold">Örüntüleri Yakala:</span> Düzenli ve simetrik olarak tekrar eden döngüleri fark et.</li>
+                        <li><span class="text-yellow-400 font-bold">Asla Varsayım Yapma:</span> Soruda açıkça belirtilmeyen hiçbir bilgiyi kendi kafandan ekleme.</li>
+                    </ul>
+                    
+                    <div class="p-4 bg-slate-900 rounded-lg text-xs text-sky-400 mt-4 border border-slate-700 font-sans">
+                        💡 <strong>Önemli Sınav Notu:</strong> KPSS Ön Lisans ve Lisans sınavlarında sayısal mantık soruları genellikle ağır işlem döngüleri içermez. Asıl amaç, karmaşık görünen veriler arasındaki bağıntıyı hızlı ve kusursuz kurabilmektir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-sm">12</span>
+                        <h3 class="text-lg font-medium text-slate-800">📌 KPSS Sayısal Mantık Çalışma Tavsiyesi</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <p>Sayısal mantık konusu sadece kural veya konu özeti okuyarak pratik olarak tam anlamıyla öğrenilemez. Soru çözme refleksi kazanmak şarttır:</p>
+                    
+                    <ul class="list-disc pl-5 space-y-1 my-3 text-sm font-medium text-slate-600">
+                        <li>Sınav gününe kadar <span class="text-indigo-600">her gün düzenli olarak 5-10 adet</span> mantık sorusu çöz.</li>
+                        <li>Karşılaştığın her problemde üşenmeden tablo oluşturma alışkanlığı edin.</li>
+                        <li>Farklı yayınlardan bol bol grafik ve veri yorumlama pratiği yap.</li>
+                        <li>Geometrik yeteneği geliştirmek adına şekil örüntülerini incele.</li>
+                        <li>Son 5-10 yılın çıkmış tüm KPSS sayısal mantık sorularını analiz ederek çöz.</li>
+                    </ul>
+                    
+                    <div class="p-4 bg-emerald-50 border-l-4 border-emerald-400 rounded-r-lg text-sm mt-3 font-medium text-emerald-800">
+                        <i class="fa-solid fa-circle-check text-emerald-500 mr-2"></i> Düzenli pratik ve deneme yapan adaylar, sınav esnasında bu soruları çok kısa süreler içerisinde tam nete ulaştırabilmektedir.
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="matematik-mantik" data-subject="matematik" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none shadow-sm hover:shadow">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../turkce/turkce.js"></script>
+</body>
+</html>

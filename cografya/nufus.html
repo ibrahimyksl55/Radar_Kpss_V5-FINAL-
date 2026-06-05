@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nüfus ve Yerleşme | Coğrafya Notları</title>
+    <link rel="shortcut icon" href="../icon.PNG" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../turkce/turkce.css">
+</head>
+<body class="bg-slate-100 flex h-screen overflow-hidden text-slate-800">
+
+    <aside class="w-64 bg-white shadow-xl flex flex-col h-full z-20 hidden md:flex">
+        <div class="h-20 flex items-center justify-center border-b border-slate-100">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wider"><i class="fa-solid fa-graduation-cap mr-2"></i>KPSS 2026</h1>
+        </div>
+        <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto custom-scrollbar">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 px-2">Ana Menü</p>
+            <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-house w-6"></i> Dashboard</a>
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4 mt-8 px-2">Dersler</p>
+            <a href="../turkce/turkce.html" class="sidebar-link"><i class="fa-solid fa-book w-6 text-slate-400"></i> Türkçe</a>
+            <a href="../matematik/matematik.html" class="sidebar-link"><i class="fa-solid fa-calculator w-6 text-slate-400"></i> Matematik</a>
+            <a href="../tarih/tarih.html" class="sidebar-link"><i class="fa-solid fa-landmark w-6 text-slate-400"></i> Tarih</a>
+            <a href="cografya.html" class="sidebar-link" style="background-color: #eef2ff; color: #4f46e5;"><i class="fa-solid fa-earth-europe w-6" style="color: #4f46e5;"></i> Coğrafya</a>
+            <a href="../vatandaslik/vatandaslik.html" class="sidebar-link"><i class="fa-solid fa-scale-balanced w-6 text-slate-400"></i> Vatandaşlık</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-full relative overflow-y-auto custom-scrollbar">
+        <header class="h-20 bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-between px-8 sticky top-0 z-10">
+            <div class="flex items-center gap-4">
+                <a href="cografya.html" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-100 hover:text-indigo-600 transition-colors tooltip" title="Coğrafya Menüsüne Dön">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <div>
+                    <h2 class="text-xl font-semibold text-slate-800">Nüfus ve Yerleşme</h2>
+                    <p class="text-sm text-slate-500">Dağılışı etkileyen faktörler ve göçler</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto w-full space-y-4">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">1</span>
+                        <h3 class="text-lg font-medium text-slate-800">📚 Nüfus Nedir?</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Belirli bir zamanda belirli bir yerde yaşayan insan sayısına <strong>nüfus</strong> denir.</p>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnek:</strong> Türkiye nüfus verileri günümüzde TÜİK tarafından açıklanmaktadır.
+                        </div>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ KPSS'de nüfusun tanımı ve nüfus özellikleri doğrudan sorulabilir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">2</span>
+                        <h3 class="text-lg font-medium text-slate-800">📊 Nüfus Sayımları</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Türkiye'de nüfus sayımları geçmişte belirli aralıklarla yapılırken günümüzde Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS) kullanılmaktadır.</p>
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">Eski Sistem</th>
+                                    <th class="border border-slate-200 p-2 text-left">Yeni Sistem</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Genel nüfus sayımı</td>
+                                    <td class="border border-slate-200 p-2">ADNKS</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Belirli yıllarda yapılırdı</td>
+                                    <td class="border border-slate-200 p-2">Her yıl güncellenir</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-4 p-3 bg-blue-50 text-blue-800 rounded border border-blue-200 text-sm font-medium">
+                            <i class="fa-solid fa-circle-info mr-2 text-blue-500"></i><strong>Önemli:</strong> ADNKS = Adrese Dayalı Nüfus Kayıt Sistemi
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">3</span>
+                        <h3 class="text-lg font-medium text-slate-800">🌍 Nüfusun Dağılışını Etkileyen Faktörler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <h4 class="font-semibold text-slate-800">Doğal Faktörler:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>İklim</li>
+                            <li>Yer şekilleri</li>
+                            <li>Su kaynakları</li>
+                            <li>Toprak yapısı</li>
+                            <li>Bitki örtüsü</li>
+                        </ul>
+                        
+                        <h4 class="font-semibold text-slate-800 mt-4">Beşeri Faktörler:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Sanayi</li>
+                            <li>Ticaret</li>
+                            <li>Turizm</li>
+                            <li>Ulaşım</li>
+                            <li>Madencilik</li>
+                        </ul>
+
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600 mt-4">
+                            <strong>Örnek:</strong> İstanbul'un kalabalık olmasının temel nedeni beşeri faktörlerdir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">4</span>
+                        <h3 class="text-lg font-medium text-slate-800">🇹🇷 Türkiye'de Nüfusun Dağılışı</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Türkiye'de nüfus her yere eşit dağılmamıştır.</p>
+                        <table class="w-full border-collapse border border-slate-200 mt-2 text-sm">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="border border-slate-200 p-2 text-left">Seyrek Nüfuslu Alanlar</th>
+                                    <th class="border border-slate-200 p-2 text-left">Yoğun Nüfuslu Alanlar</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Tuz Gölü çevresi</td>
+                                    <td class="border border-slate-200 p-2">İstanbul</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Yıldız Dağları</td>
+                                    <td class="border border-slate-200 p-2">İzmir</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Menteşe Yöresi</td>
+                                    <td class="border border-slate-200 p-2">Bursa</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-200 p-2">Doğu Anadolu'nun yüksek kesimleri</td>
+                                    <td class="border border-slate-200 p-2">Kocaeli</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ İstanbul Türkiye'nin en kalabalık ilidir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">5</span>
+                        <h3 class="text-lg font-medium text-slate-800">📈 Nüfus Artışı</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Bir ülkedeki nüfusun zaman içerisinde artmasına nüfus artışı denir.</p>
+                        
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnek:</strong> Doğum Sayısı > Ölüm Sayısı ise nüfus artar.
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <div>
+                                <h4 class="font-semibold text-slate-800">Olumlu Sonuçları:</h4>
+                                <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                                    <li>İşgücü artar</li>
+                                    <li>Üretim artabilir</li>
+                                    <li>Vergi gelirleri artabilir</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-800">Olumsuz Sonuçları:</h4>
+                                <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                                    <li>İşsizlik artabilir</li>
+                                    <li>Konut ihtiyacı artar</li>
+                                    <li>Çevre sorunları oluşabilir</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">6</span>
+                        <h3 class="text-lg font-medium text-slate-800">🔺 Nüfus Piramitleri</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>Nüfusun yaş ve cinsiyet yapısını gösteren grafiklerdir.</p>
+                        
+                        <div class="space-y-2">
+                            <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                                <strong>Geniş tabanlı piramit:</strong> Doğum oranı yüksek, gelişmemiş ülkeler.
+                            </div>
+                            <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                                <strong>Çan tipi piramit:</strong> Gelişmekte olan ülkeler.
+                            </div>
+                            <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                                <strong>Arı kovanı tipi:</strong> Gelişmiş ülkeler.
+                            </div>
+                        </div>
+
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Piramit yorumlama KPSS'nin sevdiği soru tiplerindendir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">7</span>
+                        <h3 class="text-lg font-medium text-slate-800">🚶 Göçler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <h4 class="font-semibold text-slate-800">İç Göç:</h4>
+                        <p class="text-sm text-slate-600">Ülke sınırları içerisinde yapılan göçlerdir.</p>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnek:</strong> Köyden kente göç
+                        </div>
+                        
+                        <hr class="border-slate-200">
+
+                        <h4 class="font-semibold text-slate-800">Dış Göç:</h4>
+                        <p class="text-sm text-slate-600">Ülkeler arasında gerçekleşen göçlerdir.</p>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnek:</strong> İşçi göçleri
+                        </div>
+
+                        <hr class="border-slate-200">
+
+                        <h4 class="font-semibold text-slate-800">Göç Nedenleri:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>İşsizlik</li>
+                            <li>Eğitim</li>
+                            <li>Sağlık</li>
+                            <li>Güvenlik</li>
+                            <li>Doğal afetler</li>
+                        </ul>
+
+                        <div class="mt-4 p-3 bg-red-50 text-red-800 rounded border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>⭐ Türkiye'de göçler genel olarak doğudan batıya doğrudur.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">8</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏠 Yerleşme Nedir?</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <p>İnsanların yaşadıkları alanlara yerleşme denir.</p>
+                        <h4 class="font-semibold text-slate-800">Yerleşmeyi Etkileyen Faktörler:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Su kaynakları</li>
+                            <li>İklim</li>
+                            <li>Toprak verimliliği</li>
+                            <li>Ulaşım</li>
+                            <li>Ekonomik faaliyetler</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">9</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏘️ Kırsal ve Kentsel Yerleşmeler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <h4 class="font-semibold text-slate-800">Kırsal Yerleşmeler:</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600 mb-2">
+                            <li>Köy</li>
+                            <li>Mezra</li>
+                            <li>Yayla</li>
+                            <li>Kom</li>
+                            <li>Oba</li>
+                            <li>Divan</li>
+                        </ul>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600 mb-4">
+                            <strong>Örnek:</strong> Yayla yerleşmeleri özellikle Karadeniz ve Akdeniz'de yaygındır.
+                        </div>
+
+                        <hr class="border-slate-200">
+
+                        <h4 class="font-semibold text-slate-800">Kentsel Yerleşmeler:</h4>
+                        <p class="text-sm text-slate-600">Nüfusun yoğun olduğu yerleşmelerdir.</p>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600 mb-2">
+                            <li>Sanayi şehirleri</li>
+                            <li>Liman şehirleri</li>
+                            <li>Turizm şehirleri</li>
+                            <li>Ticaret şehirleri</li>
+                        </ul>
+                        <div class="text-sm bg-white p-3 rounded border-l-2 border-emerald-300 italic text-slate-600">
+                            <strong>Örnekler:</strong> İstanbul = Ticaret + Sanayi + Ulaşım <br> Antalya = Turizm
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <button class="accordion-btn w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-slate-50 transition-colors focus:outline-none">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">10</span>
+                        <h3 class="text-lg font-medium text-slate-800">🏆 KPSS İçin Ezberlenmesi Gereken Bilgiler</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 accordion-icon"></i>
+                </button>
+                <div class="accordion-content hidden px-6 py-5 border-t border-slate-100 bg-slate-50/50 text-slate-700 leading-relaxed">
+                    <div class="space-y-4">
+                        <ul class="list-disc pl-5 space-y-2 font-medium">
+                            <li>⭐ Türkiye'nin en kalabalık ili İstanbul'dur.</li>
+                            <li>⭐ ADNKS günümüzde kullanılan nüfus sistemidir.</li>
+                            <li>⭐ İç göçler en çok kırdan kente gerçekleşir.</li>
+                            <li>⭐ Göçlerin genel yönü doğudan batıyadır.</li>
+                            <li>⭐ Nüfus yoğunluğu en fazla Marmara Bölgesi'ndedir.</li>
+                            <li>⭐ Seyrek nüfuslu alanlarda yükselti ve engebelilik fazladır.</li>
+                            <li>⭐ Nüfus piramitleri yaş yapısını gösterir.</li>
+                            <li>⭐ Yerleşmeler doğal ve beşeri faktörlerden etkilenir.</li>
+                        </ul>
+                        <div class="mt-4 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg text-sm">
+                            <i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i><strong>Önemli Not:</strong> KPSS Coğrafya'da Nüfus ve Yerleşme konusu hemen her sınavda soru gelen temel konulardan biridir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-end">
+                <button id="complete-btn" data-topic="cografya-nufus" data-subject="cografya" class="flex items-center px-6 py-3 bg-white border border-slate-200 text-slate-600 rounded-xl font-medium transition-all duration-300 hover:bg-slate-50 focus:outline-none">
+                    <i class="fa-regular fa-circle-check mr-2"></i> Konuyu Tamamladım
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../turkce/turkce.js"></script>
+</body>
+</html>
